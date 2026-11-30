@@ -408,7 +408,7 @@ There may be cases when you want to create additional firewall rules to allow sp
   # be executed with each firewall (re-)start.
   nft insert rule inet fw4 input_dtdlink udp dport 123 accept
 
-After creating custom rules, you will need to reboot your node (or restart the node's firewall) for the rules to become active. The contents of ``firewall.user`` will be included automatically in the backup file when you perform a **Backup** of your node's configuration.
+After creating custom rules, you will need to reboot your node or restart the node's firewall for the rules to become active. The contents of ``firewall.user`` will be included automatically in the backup file when you perform a **Backup** of your node's configuration.
 
 |
 
@@ -448,8 +448,12 @@ When you are logged in as *admin* you will see an **Internal Services** status d
 
 Highlighting and clicking the **Internal Services** section will allow you to manage the internal settings on your node. Context-sensitive help is available by clicking the ``Help`` button.
 
-Informational Statuses
-  **Metrics** indicates whether this node has provided metrics to an external service such as ``sysinfo`` or `Prometheus <https://en.wikipedia.org/wiki/Prometheus_(software)>`_. **Supernode** will only appear on nodes capable of being a Supernode and it indicates whether the node is currently configured as a Supernode. **LAN Monitor** indicates that LAN services are being checked for reachability, by default every five minutes. **Wireguard Monitor** indicates whether wireguard interfaces are present on the node. 
+Some status indicators are informational only. **Metrics** indicates whether this node has provided metrics to an external service such as ``sysinfo`` or `Prometheus <https://en.wikipedia.org/wiki/Prometheus_(software)>`_. **Supernode** will only appear on nodes capable of being a Supernode and it indicates whether the node is currently configured as a Supernode. **Wireguard Client Monitor** indicates whether wireguard clients are active on the node. **LAN Monitor** indicates that LAN services are being checked for reachability, by default every five minutes.
+
+Configurable Services
++++++++++++++++++++++
+
+Internal services which are configurable are described below.
 
 .. image:: _images/admin-internal-svc-2.png
  :alt: Admin Internal Services

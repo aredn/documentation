@@ -82,19 +82,17 @@ You can click the ``Cancel`` button to ignore any changes you made on this displ
 Time settings
 -------------
 
-Highlight and click the section displaying your node's time. Select your timezone from the dropdown list, where the default value is :abbr:`UTC (Coordinated Universal Time)`. Two fields are provided for entering the hostnames of :abbr:`NTP (Network Time Protocol)` servers if your node is connected to a network with network time services. You can enter valid hostnames in the *NTP Server* fields: for example ``us.pool.ntp.org`` or ``AD5BC-ntp.local.mesh``. You may also choose how often NTP will update the node’s clock by selecting a value from the *NTP Updates* dropdown list. The default is once per day [Daily] but you may also select once per hour [Hourly] or you can have your node run the NTP program [Continually]. If you run NTP on your node *Continually* then a new switch will appear which allows your node to function as an NTP Server for any of your LAN-connected devices. The *NTP Server* switch is ``disabled`` by default.
-
-By default your node can use a local *GPS Time source if one is available. To disable this behavior, slide the switch to the *off* position. If you want your node to function as a GPS time *server* you will need to install the ``whenandwhere`` package. Select and install this package from the *Packages > Download Package* list on your node. This package installs the required dependencies for a USB GPS dongle so your node can provide GPS time for itself and other local DtD linked devices.
+Highlight and click the section displaying your node's time. Select your **Timezone** from the dropdown list, where the default value is :abbr:`UTC (Coordinated Universal Time)`. Two fields are provided for entering :abbr:`NTP (Network Time Protocol)` servers. Enter valid hostnames in the **NTP Server** fields. For example ``aredn.pool.ntp.org`` or ``AD5BC-ntp.local.mesh``. You can choose how often NTP will update the node’s clock by selecting a value from the **NTP Updates** dropdown list. The default is once per day [Daily] but you may also select once per hour [Hourly] or you can have your node run the NTP program [Continually]. If you run NTP on your node *Continually* then a new switch will appear which allows your node to function as an **NTP Server** for any of your LAN-connected devices. The *NTP Server* switch is ``disabled`` by default. The time on your node will be shown in 12-hour format with am/pm. To display node time using a 24-hour format, enable the **24-Hour Clock** switch.
 
 .. image:: _images/admin-time.png
   :alt: Admin Time
   :align: center
 
-|
-
-By default the time on your node will be shown as a 12-hour clock with *am/pm*. To display node time using a 24-hour clock, enable the *24-Hour Clock* switch.
+Your node will update its time from a local **GPS Time** source if one is available. You can disable this function by sliding the switch to the *off* position. If you want your node to function as a GPS time *server* you will need to install the ``whenandwhere`` package. Select and install this package from the *Packages > Download Package* list on your node. This package includes the required dependencies for a USB GPS dongle so your node can provide GPS time for itself and other local devices.
 
 If you plan to use Wireguard tunneling, make sure that a GPS or NTP time source is reachable when the node boots so that the key exchange between the client and server will happen correctly. Without proper time synchronization, Wireguard will not establish tunnels.
+
+You may also synchronize your node's time using the **Time from PC**. Clicking the ``Sync`` button will display your computer's current time, and your node's clock will be set to this time when you click ``Done``. Click the ``Cancel`` button to cancel this synchronization and keep the node's original time.
 
 Context-sensitive help is available by clicking the ``Help`` button. You can click the ``Cancel`` button to ignore any changes you made on this display. When you are finished with your changes, click the ``Done`` button. You will then be returned to your node's *admin* view where you will be able to ``Commit`` or ``Revert`` your changes.
 

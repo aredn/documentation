@@ -90,7 +90,7 @@ Click the map to place your node and select *RF Propagation*. After you enter th
    :class: borderless
    :align: center
 
-   * - .. image:: _images/multiTX.png
+   * - .. image:: _images/multiTx.png
           :alt: Waveshed coverage plot with multiple transmitters
           :width: 100%
 

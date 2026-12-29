@@ -76,4 +76,25 @@ An example *Radio Mobile* coverage plot is shown below. After entering the site,
    :alt: Radio Mobile Coverage Plot
    :align: center
 
+
+
+Waveshed
+++++++++
+
+This web-based tool predicts the coverage of a node and draws path profiles over real terrain using the ITM-Model and GPU acceleration. Waveshed is available here: https://waveshed.io/simulate. You find the corresponding QGIS-Plugin for even more flexibility here: https://plugins.qgis.org/plugins/waveshed/
+
+Click the map to place your node and select *RF Propagation*. After you enter the frequency, the power and the antenna heights, *Run Simulation* draws the predicted signal level on the map, using the Longley-Rice model. The *Elevation profile* tool shows the terrain, the line of sight and the Fresnel Zone between two points.
+
+.. list-table::
+   :widths: 50 50
+   :class: borderless
+   :align: center
+
+   * - .. image:: _images/multiTX.png
+          :alt: Waveshed coverage plot with multiple transmitters
+          :width: 100%
+
+     - .. image:: _images/zurich_directional.png
+          :alt: Waveshed coverage plot of a directional antenna in Zurich
+          :width: 100%
 |
